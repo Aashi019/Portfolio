@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#64ffda">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Aashika K.C">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Aashika K.C - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Aashika K.C</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Slider Navigation -->
+    <div class="mobile-slider-nav">
+        <div class="slider-nav-container">
+            <a href="#home" class="slider-nav-item active" data-section="home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="#about" class="slider-nav-item" data-section="about">
+                <i class="fas fa-user"></i>
+                <span>About</span>
+            </a>
+            <a href="#skills" class="slider-nav-item" data-section="skills">
+                <i class="fas fa-code"></i>
+                <span>Skills</span>
+            </a>
+            <a href="#education" class="slider-nav-item" data-section="education">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Education</span>
+            </a>
+            <a href="#certifications" class="slider-nav-item" data-section="certifications">
+                <i class="fas fa-certificate"></i>
+                <span>Certificates</span>
+            </a>
+            <a href="#projects" class="slider-nav-item" data-section="projects">
+                <i class="fas fa-folder"></i>
+                <span>Projects</span>
+            </a>
+            <a href="#contact" class="slider-nav-item" data-section="contact">
+                <i class="fas fa-envelope"></i>
+                <span>Contact</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="profile-photo.jpg" alt="Aashika K.C" class="profile-photo">
+                </div>
+                <div class="hero-text">
+                    <h1 class="hero-name">Aashika K.C</h1>
+                    <p class="hero-role">BSc CSIT Student & Aspiring Developer</p>
+                    <p class="hero-location"><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+                    <p class="hero-summary">Passionate BSc CSIT student from Kathmandu, eager to learn and contribute to technology solutions. Interested in web development, data entry, and data visualization. Currently building skills in HTML, CSS, and JavaScript, and exploring beginner-level projects as a data analyst.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <a href="#resume" class="btn btn-secondary">View Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a dedicated BSc CSIT student from Kathmandu with a genuine passion for technology and problem-solving. Currently in my academic journey, I am actively building my foundation in computer science while exploring different areas of technology, including web development, data entry, and data visualization.</p>
+                    
+                    <p>My approach to learning is hands-on and curiosity-driven. I enjoy applying theoretical knowledge to small projects and practical exercises, which helps me understand concepts better and develop real-world skills. I am motivated by continuous growth and am always looking for opportunities to learn new tools, technologies, and methods.</p>
+                    
+                    <p>As I progress through my degree, I am actively seeking internships and collaborative projects that will allow me to contribute meaningfully while gaining experience and learning from experienced professionals. I am committed to building a strong foundation in technology and am excited about the challenges and opportunities ahead.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Academic Excellence</h4>
+                        <p>Committed to maintaining high academic standards while exploring practical applications</p>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <h4>Growth Mindset</h4>
+                        <p>Always eager to learn new technologies and embrace challenges as learning opportunities</p>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Team Player</h4>
+                        <p>Enjoy collaborative work and believe in the power of teamwork to achieve great results</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming / Web Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML</span>
+                            <span class="skill-level beginner">Beginner</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS</span>
+                            <span class="skill-level beginner">Beginner</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-level beginner">Beginner</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C / C++</span>
+                            <span class="skill-level beginner">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Web Tools / Development Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">VS Code</span>
+                            <span class="skill-level intermediate">Intermediate</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-level beginner">Beginner</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Canva</span>
+                            <span class="skill-level intermediate">Intermediate</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Bootstrap</span>
+                            <span class="skill-level beginner">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Data Entry / Data Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">MS Excel</span>
+                            <span class="skill-level intermediate">Intermediate</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Google Sheets</span>
+                            <span class="skill-level intermediate">Intermediate</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Data Cleaning & Organization</span>
+                            <span class="skill-level beginner">Beginner</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Google Forms</span>
+                            <span class="skill-level beginner">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Bachelor of Science in Computer Science and Information Technology (BSc CSIT)</h3>
+                            <span class="timeline-date">2022 - Present</span>
+                        </div>
+                        <p class="timeline-location">Tribhuvan University, Kathmandu, Nepal</p>
+                        <p class="timeline-description">Currently pursuing my undergraduate degree with a focus on software development, database systems, and computer networks. Maintaining strong academic performance while actively participating in coding workshops and tech seminars.</p>
+                        <div class="timeline-highlights">
+                            <span class="highlight-tag">Data Structures & Algorithms</span>
+                            <span class="highlight-tag">Object-Oriented Programming</span>
+                            <span class="highlight-tag">Database Management</span>
+                            <span class="highlight-tag">Web Development</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Higher Secondary Education (Science)</h3>
+                            <span class="timeline-date">2020 - 2022</span>
+                        </div>
+                        <p class="timeline-location">Kathmandu, Nepal</p>
+                        <p class="timeline-description">Completed higher secondary education with a focus on Mathematics, Physics, and Chemistry, building a strong foundation for computer science studies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications & Workshops</h2>
+            <div class="certifications-grid">
+                <div class="cert-item">
+                    <div class="cert-image">
+                        <img src="cert1.jpg" alt="FreeCodeCamp Responsive Web Design" onclick="window.open('https://www.freecodecamp.org/certification/aa_shi/responsive-web-design', '_blank')">
+                    </div>
+                    <div class="cert-content">
+                        <h4>Responsive Web Design</h4>
+                        <p>FreeCodeCamp - 2025</p>
+                        <span class="cert-skills">HTML, CSS, Responsive Design</span>
+                    </div>
+                </div>
+                
+                <div class="cert-item">
+                    <div class="cert-image">
+                        <img src="cert2.jpg" alt="Python Programming" onclick="openModal('cert2.jpg', 'Python Programming Course')">
+                    </div>
+                    <div class="cert-content">
+                        <h4>Python Programming Basics</h4>
+                        <p>Online Course - 2024</p>
+                        <span class="cert-skills">Python, Problem Solving</span>
+                    </div>
+                </div>
+                
+                <div class="cert-item">
+                    <div class="cert-image">
+                        <img src="cert3.jpg" alt="Git Workshop" onclick="openModal('cert3.jpg', 'Git & GitHub Workshop')">
+                    </div>
+                    <div class="cert-content">
+                        <h4>Git & GitHub Workshop</h4>
+                        <p>College Workshop - 2023</p>
+                        <span class="cert-skills">Version Control, Collaboration</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Certificate Modal -->
+            <div id="certModal" class="modal">
+                <span class="close">&times;</span>
+                <img class="modal-content" id="modalImg">
+                <div id="caption"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="project1.png" alt="Personal Portfolio">
+                    </div>
+                    <div class="project-content">
+                        <h3>My Portfolio</h3>
+                        <p>A responsive personal portfolio website built with HTML, CSS, and JavaScript. Features modern design principles and mobile-first approach.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="project2.png" alt="YouTube Clone">
+                    </div>
+                    <div class="project-content">
+                        <h3>YouTube Clone (HTML + CSS)</h3>
+                        <p>A static YouTube clone interface built using HTML and CSS. Recreates the visual design and layout of YouTube's homepage with responsive design principles.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Responsive Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Aashi019/YT-clone" class="project-link"><i class="fab fa-github"></i>GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="student-management.svg" alt="Student Management System">
+                    </div>
+                    <div class="project-content">
+                        <h3>Student Management System</h3>
+                        <p>A comprehensive student management system for academic institutions. Features student registration, grade management, and administrative tools with database integration.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Database Design</span>
+                            <span class="tech-tag">Academic Project</span>
+                            <span class="tech-tag">System Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Aashi019/Student-management" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <div class="resume-content">
+                <div class="resume-text">
+                    <h3>Download My Resume</h3>
+                    <p>Get a comprehensive overview of my educational background, skills, and projects in a professionally formatted PDF document.</p>
+                    <a href="Aashika_KC_Resume.pdf" class="btn btn-download" download="Aashika_KC_Resume.pdf">
+                        <i class="fas fa-download"></i> Download Resume (PDF)
+                    </a>
+                </div>
+                <div class="resume-preview">
+                    <div class="resume-thumbnail" onclick="openResume()">
+                        <i class="far fa-file-pdf"></i>
+                        <span>Click to Preview</span>
+                        <small>PDF Resume</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h3>Let's Connect!</h3>
+                    <p>I'm always open to discussing opportunities, collaborating on projects, or simply connecting with fellow tech enthusiasts. Feel free to reach out!</p>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:aashikakc19@gmail.com">aashikakc19@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Kathmandu, Nepal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/aashika-kc-aa8a96349/" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Aashi019" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/_aashika19/" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Aashika K.C. All rights reserved. | Built with passion and dedication</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
