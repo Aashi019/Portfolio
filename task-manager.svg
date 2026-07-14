@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#f6f6fb"/>
+
+  <text x="600" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#1f1f35">☑ TaskManager</text>
+  <text x="600" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#5e5c79">Organize your workflow with elegance.</text>
+
+  <rect x="135" y="245" width="930" height="640" rx="28" fill="#ffffff" stroke="#e5e7f0"/>
+
+  <rect x="185" y="305" width="560" height="54" rx="12" fill="#ffffff" stroke="#dde2ef"/>
+  <text x="210" y="340" font-family="Arial, sans-serif" font-size="20" fill="#8b8ea8">Create a new task...</text>
+  <rect x="765" y="305" width="205" height="54" rx="12" fill="#7866f4"/>
+  <text x="868" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">+ Add Task</text>
+
+  <rect x="185" y="425" width="355" height="52" rx="12" fill="#ffffff" stroke="#dde2ef"/>
+  <text x="210" y="458" font-family="Arial, sans-serif" font-size="18" fill="#9aa0b7">Search your tasks...</text>
+  <rect x="565" y="425" width="405" height="52" rx="14" fill="#f6f4ff"/>
+  <rect x="578" y="433" width="90" height="36" rx="11" fill="#ffffff"/>
+  <text x="623" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#7866f4" font-weight="700">All</text>
+  <text x="695" y="458" font-family="Arial, sans-serif" font-size="18" fill="#7a7c96">Pending</text>
+  <text x="820" y="458" font-family="Arial, sans-serif" font-size="18" fill="#7a7c96">Completed</text>
+
+  <line x1="185" y1="500" x2="980" y2="500" stroke="#edf0f6" stroke-width="2"/>
+
+  <text x="185" y="572" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#20203a">Your Tasks</text>
+  <circle cx="375" cy="562" r="17" fill="#eef0ff"/>
+  <text x="375" y="568" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#7866f4">0</text>
+
+  <circle cx="600" cy="690" r="38" fill="#f4f3ff"/>
+  <rect x="586" y="672" width="12" height="12" rx="2" fill="#a7a5c7"/>
+  <rect x="603" y="672" width="32" height="12" rx="2" fill="#a7a5c7"/>
+  <rect x="586" y="689" width="12" height="12" rx="2" fill="#a7a5c7"/>
+  <rect x="603" y="689" width="32" height="12" rx="2" fill="#a7a5c7"/>
+  <rect x="586" y="706" width="12" height="12" rx="2" fill="#a7a5c7"/>
+  <rect x="603" y="706" width="32" height="12" rx="2" fill="#a7a5c7"/>
+
+  <text x="600" y="783" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1f1f35">No tasks yet</text>
+  <text x="600" y="822" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#666a88">Start your day by adding a new task above.</text>
+</svg>

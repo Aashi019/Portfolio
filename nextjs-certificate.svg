@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f6ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="28" y="28" width="1144" height="744" rx="20" fill="#ffffff" stroke="#0f172a" stroke-width="14"/>
+  <rect x="76" y="76" width="86" height="648" fill="#0f172a"/>
+  <rect x="1044" y="76" width="80" height="648" fill="#0f172a"/>
+  <rect x="104" y="116" width="300" height="18" fill="url(#accent)"/>
+  <rect x="900" y="116" width="196" height="18" fill="#0ea5e9"/>
+  <text x="136" y="185" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#0f172a">simplilearn</text>
+  <text x="345" y="185" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#0ea5e9">skillUp</text>
+  <text x="136" y="300" font-family="Georgia, serif" font-size="52" fill="#334155">CERTIFICATE OF</text>
+  <text x="136" y="372" font-family="Georgia, serif" font-size="86" fill="#334155">COMPLETION</text>
+  <text x="136" y="510" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#111827">Aashika K.C</text>
+  <line x1="136" y1="530" x2="700" y2="530" stroke="#a8a8a8" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="136" y="606" font-family="Arial, sans-serif" font-size="24" fill="#6b7280">has successfully completed the online course:</text>
+  <text x="136" y="646" font-family="Arial, sans-serif" font-size="30" fill="#111827">Next.js</text>
+  <text x="136" y="720" font-family="Arial, sans-serif" font-size="22" fill="#6b7280">9th July 2026</text>
+</svg>

@@ -1,89 +1,121 @@
-<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
-    </linearGradient>
-    <linearGradient id="screenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0f3460;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#16537e;stop-opacity:1" />
-    </linearGradient>
-  </defs>
-  
-  <!-- Background -->
-  <rect width="400" height="250" fill="url(#bgGradient)" rx="8"/>
-  
-  <!-- Computer Screen -->
-  <rect x="50" y="40" width="300" height="170" fill="url(#screenGradient)" rx="8" stroke="#00d4aa" stroke-width="2"/>
-  <rect x="60" y="50" width="280" height="150" fill="#1a1a2e" rx="4"/>
-  
-  <!-- Header Bar -->
-  <rect x="65" y="55" width="270" height="25" fill="#00d4aa" rx="2"/>
-  <text x="200" y="70" text-anchor="middle" fill="#1a1a2e" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Student Management System</text>
-  
-  <!-- Navigation -->
-  <rect x="70" y="85" width="40" height="15" fill="#00d4aa" opacity="0.7" rx="2"/>
-  <text x="90" y="95" text-anchor="middle" fill="white" font-family="Arial" font-size="8">Students</text>
-  
-  <rect x="120" y="85" width="35" height="15" fill="#333" rx="2"/>
-  <text x="137" y="95" text-anchor="middle" fill="#ccc" font-family="Arial" font-size="8">Grades</text>
-  
-  <rect x="165" y="85" width="35" height="15" fill="#333" rx="2"/>
-  <text x="182" y="95" text-anchor="middle" fill="#ccc" font-family="Arial" font-size="8">Reports</text>
-  
-  <!-- Table Headers -->
-  <rect x="70" y="105" width="260" height="15" fill="#2a2a3e"/>
-  <text x="75" y="114" fill="#00d4aa" font-family="Arial" font-size="7" font-weight="bold">ID</text>
-  <text x="105" y="114" fill="#00d4aa" font-family="Arial" font-size="7" font-weight="bold">Name</text>
-  <text x="180" y="114" fill="#00d4aa" font-family="Arial" font-size="7" font-weight="bold">Course</text>
-  <text x="240" y="114" fill="#00d4aa" font-family="Arial" font-size="7" font-weight="bold">Grade</text>
-  <text x="285" y="114" fill="#00d4aa" font-family="Arial" font-size="7" font-weight="bold">Actions</text>
-  
-  <!-- Table Rows -->
-  <g fill="white" font-family="Arial" font-size="7">
-    <!-- Row 1 -->
-    <rect x="70" y="120" width="260" height="12" fill="#1f1f2e" opacity="0.5"/>
-    <text x="75" y="128" fill="#ccc">001</text>
-    <text x="105" y="128" fill="#ccc">Aashika K.C.</text>
-    <text x="180" y="128" fill="#ccc">BSc CSIT</text>
-    <text x="245" y="128" fill="#00d4aa">A+</text>
-    <circle cx="295" cy="126" r="3" fill="#00d4aa"/>
-    <circle cx="308" cy="126" r="3" fill="#ff6b6b"/>
-    <circle cx="321" cy="126" r="3" fill="#4ecdc4"/>
-    
-    <!-- Row 2 -->
-    <text x="75" y="142" fill="#ccc">002</text>
-    <text x="105" y="142" fill="#ccc">Student Two</text>
-    <text x="180" y="142" fill="#ccc">BCA</text>
-    <text x="245" y="142" fill="#feca57">B+</text>
-    <circle cx="295" cy="140" r="3" fill="#00d4aa"/>
-    <circle cx="308" cy="140" r="3" fill="#ff6b6b"/>
-    <circle cx="321" cy="140" r="3" fill="#4ecdc4"/>
-    
-    <!-- Row 3 -->
-    <rect x="70" y="148" width="260" height="12" fill="#1f1f2e" opacity="0.5"/>
-    <text x="75" y="156" fill="#ccc">003</text>
-    <text x="105" y="156" fill="#ccc">Student Three</text>
-    <text x="180" y="156" fill="#ccc">BSc CSIT</text>
-    <text x="245" y="156" fill="#48dbfb">A-</text>
-    <circle cx="295" cy="154" r="3" fill="#00d4aa"/>
-    <circle cx="308" cy="154" r="3" fill="#ff6b6b"/>
-    <circle cx="321" cy="154" r="3" fill="#4ecdc4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f4f6fb"/>
+
+  <rect x="0" y="0" width="280" height="760" fill="#11192b"/>
+  <rect x="18" y="16" width="24" height="24" rx="6" fill="#1d4ed8"/>
+  <path d="M21 22h18l-9 6z" fill="#e5eefc"/>
+  <text x="54" y="34" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">StudentHive</text>
+  <path d="M250 27l8 8 8-8" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g font-family="Arial, sans-serif" font-size="14" fill="#d1d5db">
+    <rect x="16" y="56" width="248" height="44" rx="8" fill="#233047"/>
+    <rect x="24" y="68" width="14" height="14" rx="2" fill="#d1d5db" opacity="0.8"/>
+    <path d="M27 70v10M24 76h8" stroke="#11192b" stroke-width="1.8"/>
+    <text x="52" y="82">Dashboard</text>
+
+    <text x="52" y="130">Students</text>
+    <text x="52" y="166">Courses</text>
+    <text x="52" y="202">Attendance</text>
+    <text x="52" y="238">Grades</text>
+    <path d="M22 118h14v12H22zM22 154h14v12H22zM22 190h14v12H22zM22 226h14v12H22z" fill="none" stroke="#d1d5db" stroke-width="1.8"/>
   </g>
-  
-  <!-- Add Student Button -->
-  <rect x="250" y="170" width="75" height="20" fill="#00d4aa" rx="3"/>
-  <text x="287" y="182" text-anchor="middle" fill="#1a1a2e" font-family="Arial" font-size="9" font-weight="bold">+ Add Student</text>
-  
-  <!-- Database Icon -->
-  <g transform="translate(320, 35)">
-    <ellipse cx="15" cy="8" rx="12" ry="4" fill="#00d4aa" opacity="0.8"/>
-    <rect x="3" y="8" width="24" height="16" fill="#00d4aa" opacity="0.6"/>
-    <ellipse cx="15" cy="24" rx="12" ry="4" fill="#00d4aa" opacity="0.8"/>
-    <ellipse cx="15" cy="16" rx="12" ry="4" fill="#00d4aa" opacity="0.9"/>
+
+  <line x1="16" y1="284" x2="264" y2="284" stroke="#263246" stroke-width="1.5"/>
+  <circle cx="34" cy="380" r="18" fill="#3b5bfd"/>
+  <text x="34" y="386" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">A</text>
+  <text x="58" y="373" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Admin User</text>
+  <text x="58" y="392" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">Administrator</text>
+
+  <text x="340" y="62" font-family="Arial, sans-serif" font-size="56" font-weight="700" fill="#111827">Dashboard</text>
+  <text x="340" y="88" font-family="Arial, sans-serif" font-size="20" fill="#64748b">Welcome to the Student Management System</text>
+
+  <g>
+    <rect x="340" y="118" width="190" height="136" rx="10" fill="#ffffff" stroke="#dbe2ee"/>
+    <text x="360" y="150" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Total Students</text>
+    <text x="360" y="186" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111827">5</text>
+    <text x="360" y="210" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Number of enrolled</text>
+    <text x="360" y="227" font-family="Arial, sans-serif" font-size="12" fill="#64748b">students</text>
   </g>
-  
-  <!-- Code brackets decoration -->
-  <text x="15" y="30" fill="#00d4aa" font-family="monospace" font-size="16" opacity="0.6">&lt;/&gt;</text>
-  <text x="360" y="230" fill="#00d4aa" font-family="monospace" font-size="16" opacity="0.6">{ }</text>
+
+  <g>
+    <rect x="548" y="118" width="190" height="136" rx="10" fill="#ffffff" stroke="#dbe2ee"/>
+    <text x="568" y="150" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Total Courses</text>
+    <text x="568" y="186" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111827">5</text>
+    <text x="568" y="210" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Available courses this</text>
+    <text x="568" y="227" font-family="Arial, sans-serif" font-size="12" fill="#64748b">semester</text>
+  </g>
+
+  <g>
+    <rect x="756" y="118" width="190" height="136" rx="10" fill="#ffffff" stroke="#dbe2ee"/>
+    <text x="776" y="150" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Average Attendance</text>
+    <text x="776" y="186" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111827">85%</text>
+    <text x="776" y="210" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Student attendance</text>
+    <text x="776" y="227" font-family="Arial, sans-serif" font-size="12" fill="#64748b">rate</text>
+  </g>
+
+  <g>
+    <rect x="964" y="118" width="190" height="136" rx="10" fill="#ffffff" stroke="#dbe2ee"/>
+    <text x="984" y="150" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Average Grade</text>
+    <text x="984" y="186" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111827">87%</text>
+    <text x="984" y="210" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Student performance</text>
+  </g>
+
+  <g>
+    <rect x="340" y="276" width="368" height="34" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="340" y="276" width="96" height="34" rx="8" fill="#eef2ff"/>
+    <text x="388" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">Course Enrollment</text>
+    <text x="483" y="298" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Student Grades</text>
+  </g>
+
+  <g>
+    <rect x="340" y="318" width="494" height="420" rx="10" fill="#ffffff" stroke="#dbe2ee"/>
+    <text x="360" y="356" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#111827">Course Enrollment</text>
+    <text x="360" y="380" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Current enrollment numbers for each course</text>
+    <rect x="378" y="414" width="360" height="188" fill="none" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+    <g stroke="#e2e8f0">
+      <line x1="378" y1="460" x2="738" y2="460"/>
+      <line x1="378" y1="507" x2="738" y2="507"/>
+      <line x1="378" y1="554" x2="738" y2="554"/>
+      <line x1="430" y1="414" x2="430" y2="602"/>
+      <line x1="485" y1="414" x2="485" y2="602"/>
+      <line x1="540" y1="414" x2="540" y2="602"/>
+      <line x1="595" y1="414" x2="595" y2="602"/>
+      <line x1="650" y1="414" x2="650" y2="602"/>
+      <line x1="705" y1="414" x2="705" y2="602"/>
+    </g>
+    <rect x="388" y="470" width="22" height="132" fill="#2563eb"/>
+    <rect x="414" y="436" width="22" height="166" fill="#d1d5db"/>
+    <rect x="444" y="490" width="22" height="112" fill="#2563eb"/>
+    <rect x="470" y="450" width="22" height="152" fill="#d1d5db"/>
+    <rect x="500" y="506" width="22" height="96" fill="#2563eb"/>
+    <rect x="526" y="474" width="22" height="128" fill="#d1d5db"/>
+    <rect x="556" y="528" width="22" height="74" fill="#2563eb"/>
+    <rect x="582" y="444" width="22" height="158" fill="#d1d5db"/>
+    <rect x="612" y="538" width="22" height="64" fill="#2563eb"/>
+    <rect x="638" y="486" width="22" height="116" fill="#d1d5db"/>
+    <rect x="668" y="548" width="22" height="54" fill="#2563eb"/>
+    <rect x="694" y="492" width="22" height="110" fill="#d1d5db"/>
+    <g font-family="Arial, sans-serif" font-size="12" fill="#64748b">
+      <text x="360" y="610">0</text>
+      <text x="355" y="564">9</text>
+      <text x="350" y="517">18</text>
+      <text x="350" y="470">27</text>
+      <text x="350" y="424">36</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="862" y="318" width="292" height="420" rx="10" fill="#ffffff" stroke="#dbe2ee"/>
+    <text x="882" y="356" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111827">Grade</text>
+    <text x="882" y="384" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111827">Distribution</text>
+    <text x="882" y="412" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Distribution of grades</text>
+    <text x="882" y="432" font-family="Arial, sans-serif" font-size="14" fill="#64748b">across all students</text>
+    <circle cx="1010" cy="528" r="84" fill="none" stroke="#d1d5db" stroke-width="18"/>
+    <path d="M1010 444 A84 84 0 0 1 1085 572" fill="none" stroke="#10b981" stroke-width="18" stroke-linecap="round"/>
+    <path d="M1085 572 A84 84 0 0 1 1002 612" fill="none" stroke="#f97316" stroke-width="18" stroke-linecap="round"/>
+    <path d="M1002 612 A84 84 0 0 1 980 602" fill="none" stroke="#ef4444" stroke-width="18" stroke-linecap="round"/>
+    <text x="938" y="614" font-family="Arial, sans-serif" font-size="12" fill="#10b981">Present</text>
+    <text x="1008" y="614" font-family="Arial, sans-serif" font-size="12" fill="#f97316">Late</text>
+    <text x="1066" y="614" font-family="Arial, sans-serif" font-size="12" fill="#ef4444">Absent</text>
+  </g>
 </svg>

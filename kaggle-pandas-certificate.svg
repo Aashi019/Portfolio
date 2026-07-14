@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <clipPath id="round"><rect x="0" y="0" width="1200" height="800" rx="18" ry="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="800" fill="#fbfbfb"/>
+    <rect x="62" y="58" width="1076" height="684" rx="10" fill="#ffffff" stroke="#1f2937" stroke-width="8"/>
+    <path d="M930 0 L1200 0 L1200 210 L1075 210 C1020 210 985 175 960 130 C942 98 925 50 930 0 Z" fill="#fde047"/>
+    <path d="M1010 156 C1050 108 1110 90 1180 132 C1240 168 1236 246 1188 290 C1148 328 1090 320 1056 286 C1032 262 1000 218 1010 156 Z" fill="#22c55e" opacity="0.95"/>
+    <path d="M1076 132 C1108 112 1140 100 1200 110 L1200 345 C1165 345 1120 338 1090 304 C1056 263 1048 170 1076 132 Z" fill="#38bdf8" opacity="0.92"/>
+    <text x="132" y="182" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#38bdf8">kaggle</text>
+    <text x="135" y="224" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#6b7280" letter-spacing="2">CERTIFICATE OF COMPLETION</text>
+    <text x="136" y="380" font-family="Arial, sans-serif" font-size="66" font-weight="700" fill="#1f2937">Aashika kc</text>
+    <text x="136" y="430" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#6b7280" letter-spacing="1.8">HAS SUCCESSFULLY COMPLETED THE COURSE</text>
+    <text x="136" y="530" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#1f2937">Pandas</text>
+    <line x1="136" y1="560" x2="800" y2="560" stroke="#d1d5db" stroke-width="3"/>
+    <text x="136" y="610" font-family="Arial, sans-serif" font-size="18" fill="#6b7280" letter-spacing="1.5">ON MAY 18, 2026</text>
+  </g>
+</svg>
